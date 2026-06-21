@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Profiling output
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+
+# Benchmark artifacts (keep committed plots; ignore scratch)
+*.tmp
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
